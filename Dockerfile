@@ -1,4 +1,4 @@
-FROM ortussolutions/boxlang:cli-alpine-1.19.0
+FROM ortussolutions/boxlang:cli-alpine-1.20.0
 
 WORKDIR /opt/test-runner
 
